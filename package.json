@@ -1,0 +1,51 @@
+{
+  "name": "dsh-speckit-auto",
+  "version": "0.2.13",
+  "type": "module",
+  "description": "Speckit 自动模式，以及会话标题栏和输入区的只读规格进度。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "speckit",
+    "spec-driven",
+    "system-prompt"
+  ],
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "state.js",
+    "activation.js",
+    "reminder.js"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.18.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "external": [
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

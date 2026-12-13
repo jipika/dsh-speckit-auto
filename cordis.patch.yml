@@ -1,0 +1,10 @@
+# dsh-speckit-auto bundle layer.
+#
+# 一个 host entry：条件系统提示段（auto=false 时求值空串，渲染期被过滤）。
+# client 半边由 package.json 的 dsh.client 声明加载，往 settings.general.item
+# 槽注册一行 Switch。配置读写走 entry id 同名 namespace（volatile 字段）。
+#
+# 回滚：删掉下面这个 insert 块（或整个 bundles 挂载）+ package.json 依赖行，重启。
+- insert:
+    - id: dsh-speckit-auto
+      name: dsh-speckit-auto
