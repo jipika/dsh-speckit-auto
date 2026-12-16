@@ -25,7 +25,8 @@
     "README.md",
     "state.js",
     "activation.js",
-    "reminder.js"
+    "reminder.js",
+    "LICENSE"
   ],
   "engines": {
     "dsh": ">=0.2.0"
@@ -47,5 +48,10 @@
   },
   "scripts": {
     "test": "node --test"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-speckit-auto.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-speckit-auto#readme"
 }
